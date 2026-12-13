@@ -8,7 +8,6 @@ import { describe, it, expect } from "vitest";
 import {
   unitsMinToRate,
   rateToUnitsMin,
-  unitsToRate,
   rateToUnits,
 } from "../src/lib/calc-engine.js";
 import presets from "../src/data/drug-presets.json";
@@ -30,9 +29,11 @@ describe("vasopressin, units/min", () => {
     expect(r.value).toBe(0.03);
     expect(r.unit).toBe("units/min");
   });
-  it("is not the units/hr answer (guards against the 60× mix-up)", () => {
-    const wrong = unitsToRate({ unitsPerHr: 0.03, ...VASO_BAG }).value; // 0.15
-    expect(unitsMinToRate({ unitsPerMin: 0.03, ...VASO_BAG }).value).toBeCloseTo(wrong * 60, 5);
+  it("is 60× the units/hr answer (guards against the units mix-up)", () => {
+    // same number treated as units/hr: 0.03 ÷ 0.2 = 0.15 mL/hr (displays as 0.2)
+    const asUnitsHr = 0.03 / VASO_BAG.totalUnits * VASO_BAG.totalVolumeMl;
+    expect(asUnitsHr).toBeCloseTo(0.15, 10);
+    expect(unitsMinToRate({ unitsPerMin: 0.03, ...VASO_BAG }).value).toBeCloseTo(asUnitsHr * 60, 10);
   });
   it("the preset uses the units/min mode", () => {
     const vaso = presets.drugs.find((d) => d.id === "vasopressin");
