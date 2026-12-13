@@ -35,6 +35,12 @@ describe("vasopressin, units/min", () => {
     expect(asUnitsHr).toBeCloseTo(0.15, 10);
     expect(unitsMinToRate({ unitsPerMin: 0.03, ...VASO_BAG }).value).toBeCloseTo(asUnitsHr * 60, 10);
   });
+  it("worked steps show enough concentration digits to match the answer", () => {
+    // custom bag 20 units / 60 mL: 1.8 ÷ 0.33 would read 5.5, the answer is 5.4
+    const r = unitsMinToRate({ unitsPerMin: 0.03, totalUnits: 20, totalVolumeMl: 60 });
+    expect(r.value).toBe(5.4);
+    expect(r.steps.join(" ")).toContain("0.3333");
+  });
   it("the preset uses the units/min mode", () => {
     const vaso = presets.drugs.find((d) => d.id === "vasopressin");
     expect(vaso.doseMode).toBe("unitsMin");

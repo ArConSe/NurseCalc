@@ -362,24 +362,28 @@ export function rateToUnits({ rateMlHr, totalUnits, totalVolumeMl }) {
  */
 export function unitsMinToRate({ unitsPerMin, totalUnits, totalVolumeMl }) {
   const concUnitsMl = totalUnits / totalVolumeMl;
+  // show enough concentration digits that the written steps give the same answer
+  const c = round(concUnitsMl, 4);
   const value = (unitsPerMin * 60) / concUnitsMl;
   return {
     value: round(value, 1),
     unit: "mL/hr",
     concUnitsMl: round(concUnitsMl, 2),
     methods: {
-      formula: `mL/hr = (${unitsPerMin} units/min × 60) ÷ ${round(concUnitsMl, 2)} units/mL = ${round(value, 1)} mL/hr`,
+      formula: `mL/hr = (${unitsPerMin} units/min × 60) ÷ ${c} units/mL = ${round(value, 1)} mL/hr`,
     },
     steps: [
-      `Concentration = ${totalUnits} units ÷ ${totalVolumeMl} mL = ${round(concUnitsMl, 2)} units/mL`,
+      `Concentration = ${totalUnits} units ÷ ${totalVolumeMl} mL = ${c} units/mL`,
       `units/hr = ${unitsPerMin} units/min × 60 = ${round(unitsPerMin * 60, 2)} units/hr`,
-      `mL/hr = ${round(unitsPerMin * 60, 2)} ÷ ${round(concUnitsMl, 2)} = ${round(value, 1)} mL/hr`,
+      `mL/hr = ${round(unitsPerMin * 60, 2)} ÷ ${c} = ${round(value, 1)} mL/hr`,
     ],
   };
 }
 
 export function rateToUnitsMin({ rateMlHr, totalUnits, totalVolumeMl }) {
   const concUnitsMl = totalUnits / totalVolumeMl;
+  // show enough concentration digits that the written steps give the same answer
+  const c = round(concUnitsMl, 4);
   const raw = (rateMlHr * concUnitsMl) / 60;
   const value = round(raw, 3);
   return {
@@ -388,10 +392,10 @@ export function rateToUnitsMin({ rateMlHr, totalUnits, totalVolumeMl }) {
     unit: "units/min",
     concUnitsMl: round(concUnitsMl, 2),
     methods: {
-      formula: `units/min = (${rateMlHr} mL/hr × ${round(concUnitsMl, 2)} units/mL) ÷ 60 = ${value} units/min`,
+      formula: `units/min = (${rateMlHr} mL/hr × ${c} units/mL) ÷ 60 = ${value} units/min`,
     },
     steps: [
-      `units/hr = ${rateMlHr} × ${round(concUnitsMl, 2)} = ${round(rateMlHr * concUnitsMl, 2)} units/hr`,
+      `units/hr = ${rateMlHr} × ${c} = ${round(rateMlHr * concUnitsMl, 2)} units/hr`,
       `units/min = ${round(rateMlHr * concUnitsMl, 2)} ÷ 60 = ${value} units/min`,
     ],
   };
