@@ -10,6 +10,8 @@ import {
   rateToDoseMgHr,
   unitsToRate,
   rateToUnits,
+  unitsMinToRate,
+  rateToUnitsMin,
 } from "../lib/calc-engine.js";
 import { runValidation, validateDoseRange } from "../lib/validation.js";
 import { formatMlHr } from "../lib/format.js";
@@ -23,6 +25,7 @@ const DOSE_UNIT = {
   mgMin: "mg/min",
   mgHr: "mg/hr",
   unitsHr: "units/hr",
+  unitsMin: "units/min",
 };
 
 // engine function pairs per dose mode: [dose→rate, rate→dose]
@@ -32,6 +35,7 @@ const ENGINES = {
   mgMin: [doseToRateMgMin, rateToDoseMgMin],
   mgHr: [doseToRateMgHr, rateToDoseMgHr],
   unitsHr: [unitsToRate, rateToUnits],
+  unitsMin: [unitsMinToRate, rateToUnitsMin],
 };
 
 export default function Titration() {
@@ -48,7 +52,7 @@ export default function Titration() {
 
   const drug = presets.drugs.find((d) => d.id === drugId);
   const mode = drug.doseMode;
-  const isUnits = mode === "unitsHr";
+  const isUnits = mode === "unitsHr" || mode === "unitsMin";
   const needsWeight = mode === "mcgKgMin";
   const isCustom = presetIdx === "custom";
   const preset = isCustom ? null : drug.presets[Number(presetIdx)];
@@ -93,6 +97,7 @@ export default function Titration() {
           mgMin: { doseMgMin: Number(dose) },
           mgHr: { doseMgHr: Number(dose) },
           unitsHr: { unitsPerHr: Number(dose) },
+          unitsMin: { unitsPerMin: Number(dose) },
         }[mode];
         result = toRate({ ...doseArg, ...w, ...conc });
       } else {

@@ -16,7 +16,7 @@ Live site (after the first deploy from `main`): https://arconse.github.io/NurseC
 | --- | --- |
 | IV Drip Rate (gtt/min) — gravity, prominent | `dripRate` |
 | Weight-Based Dosing (kg/lb toggle) | `weightBased` |
-| Titration drips — bidirectional, 14 drug presets | `doseToRateWeight`, `rateToDoseWeight`, `doseToRateMcgMin`, `rateToDoseMcgMin`, `doseToRateMgMin`, `rateToDoseMgMin`, `doseToRateMgHr`, `rateToDoseMgHr`, `unitsToRate`, `rateToUnits` |
+| Titration drips — bidirectional, 14 drug presets | `doseToRateWeight`, `rateToDoseWeight`, `doseToRateMcgMin`, `rateToDoseMcgMin`, `doseToRateMgMin`, `rateToDoseMgMin`, `doseToRateMgHr`, `rateToDoseMgHr`, `unitsToRate`, `rateToUnits`, `unitsMinToRate`, `rateToUnitsMin` |
 | Oral / Tablet | `oralTablet` |
 | Liquid / Injectable | `liquidDose` |
 | IV Pump Rate (mL/hr) | `pumpRate` |
