@@ -1,0 +1,1134 @@
+{
+  "_meta": {
+    "purpose": "General drug-handbook cards for the Drug Guide screen (ward/emergency medications beyond the titration drips).",
+    "sourcing": "Grounded in OPEN, freely available references: U.S. FDA prescribing information (DailyMed / openFDA), Open RN 'Nursing Pharmacology' (CC BY), StatPearls, MedlinePlus, and the WHO Model Formulary; AHA ACLS guidelines for the emergency drugs. Dose summaries and antidotes spot-verified against these sources (2025-2026) and are typical adult references for learning. PARAPHRASED nursing implications — never verbatim monograph text. The prescriber's order and facility policy always override; pediatric dosing defers to a pediatric reference.",
+    "selection": "High-yield medications for nursing students and ward nurses, organized by drug class. Spans ACLS/emergency, cardiovascular, antibiotics, endocrine/antidiabetics, anticoagulants, pain/sedation + reversal, respiratory, GI, CNS/seizure, fluids & electrolytes, and obstetrics."
+  },
+  "drugs": [
+    {
+      "id": "atropine",
+      "generic": "atropine",
+      "brand": "—",
+      "category": "anticholinergic",
+      "group": "Emergency & antidotes",
+      "highAlert": false,
+      "doseSummary": "Symptomatic bradycardia: 0.5–1 mg IV q3–5 min, max 3 mg (ACLS)",
+      "keyActions": [
+        "Rapid IV push (≥0.5 mg to avoid paradoxical bradycardia)",
+        "Continuous ECG; watch HR response",
+        "Expect dry mouth, blurred vision, urinary retention"
+      ],
+      "nursing": {
+        "before": "Baseline HR, rhythm, BP. Continuous ECG during use.",
+        "administration": "Rapid IV push; doses under 0.5 mg in adults can cause paradoxical bradycardia.",
+        "monitor": "HR/rhythm response, anticholinergic effects — dry mouth, urinary retention, blurred vision, confusion (elderly).",
+        "holdNotify": "Tachydysrhythmias, chest pain, worsening rhythm.",
+        "contraindication": "Angle-closure glaucoma; use caution in MI (tachycardia raises O2 demand).",
+        "teaching": "Dry mouth and blurred vision are expected and transient.",
+        "source": "per AHA ACLS guidelines & FDA labeling (DailyMed)"
+      }
+    },
+    {
+      "id": "adenosine",
+      "generic": "adenosine",
+      "brand": "Adenocard",
+      "category": "antiarrhythmic",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "Stable SVT: 6 mg rapid IV push, then 12 mg if no conversion (ACLS)",
+      "keyActions": [
+        "Push fast over 1–2 s, then immediate 20 mL NS flush",
+        "Warn patient first: brief chest pressure/flushing",
+        "Continuous ECG — a brief pause is expected"
+      ],
+      "nursing": {
+        "before": "Continuous ECG and emergency equipment at bedside. Large-bore IV as proximal as possible (antecubital).",
+        "administration": "Push over 1–2 seconds, immediately followed by a 20 mL NS flush; half-life is seconds.",
+        "monitor": "ECG during push — a brief pause/asystole is expected before conversion. BP, HR.",
+        "holdNotify": "Prolonged asystole, bronchospasm, persistent dysrhythmia.",
+        "teaching": "Warn the patient FIRST: brief chest pressure, flushing, and a frightening 'sinking' feeling lasting seconds are expected.",
+        "contraindication": "2nd/3rd-degree block or sick sinus without pacemaker; caution in asthma.",
+        "source": "per AHA ACLS guidelines & FDA labeling (DailyMed)"
+      }
+    },
+    {
+      "id": "digoxin",
+      "generic": "digoxin",
+      "brand": "Lanoxin",
+      "category": "cardiac glycoside",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "Maintenance 0.125–0.25 mg PO/IV daily; therapeutic level 0.5–2 ng/mL",
+      "keyActions": [
+        "Apical pulse 1 full minute — hold if <60 (adult)",
+        "Check K+ (low K+ → toxicity) & dig level",
+        "Watch toxicity: nausea, visual halos; antidote DigiFab"
+      ],
+      "nursing": {
+        "before": "Apical pulse for one FULL minute — hold and notify if <60/min in adults (peds threshold per pediatric reference). Check potassium: hypokalemia potentiates toxicity.",
+        "monitor": "Digoxin level, K+/Mg2+/Ca2+, renal function, HR and rhythm.",
+        "holdNotify": "HR below cutoff, or toxicity signs: anorexia, nausea/vomiting (earliest), visual changes — halos, yellow-green tint — confusion, new dysrhythmias.",
+        "antidote": "Digoxin immune Fab (DigiFab)",
+        "teaching": "Take the pulse before each dose; same time daily; report appetite loss or visual changes immediately.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "furosemide",
+      "generic": "furosemide",
+      "brand": "Lasix",
+      "category": "loop diuretic",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "20–80 mg PO/IV; IV push slowly (≤20 mg/min) — rapid push risks ototoxicity",
+      "keyActions": [
+        "Slow IV push (≤20 mg/min)",
+        "Monitor K+, BP, strict I&O, daily weight",
+        "Watch hearing (ototoxicity); dose in the morning"
+      ],
+      "nursing": {
+        "before": "Baseline BP, K+, renal function, weight.",
+        "administration": "Give in the morning (and early afternoon if BID) to avoid nocturia. Slow IV push.",
+        "monitor": "K+ (hypokalemia — watch with digoxin!), BP (orthostatic), strict I&O, daily weight, hearing (tinnitus = ototoxicity).",
+        "holdNotify": "SBP below ordered floor, K+ below normal, no urine response, hearing changes.",
+        "teaching": "Rise slowly; eat potassium-rich foods unless restricted; report ringing in ears; daily same-scale weights.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "metoprolol",
+      "generic": "metoprolol",
+      "brand": "Lopressor",
+      "category": "beta blocker",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "25–100 mg PO BID (tartrate); IV 5 mg slow push per protocol",
+      "keyActions": [
+        "Apical pulse & BP — hold if HR<60 or SBP<100",
+        "Never stop abruptly (taper)",
+        "Diabetics: masks hypoglycemia tachycardia"
+      ],
+      "nursing": {
+        "before": "Apical pulse and BP — hold and clarify if HR <60 or SBP <100 (or per order/policy).",
+        "monitor": "HR, BP, signs of HF (edema, dyspnea, weight gain), glucose in diabetics — beta blockade masks tachycardia of hypoglycemia.",
+        "holdNotify": "Bradycardia, hypotension, wheezing (bronchospasm), worsening HF.",
+        "teaching": "Never stop abruptly — taper (rebound hypertension/angina). Check pulse before doses. Diabetics: monitor glucose more closely.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "captopril",
+      "generic": "captopril",
+      "brand": "Capoten",
+      "category": "ACE inhibitor",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "12.5–50 mg PO BID–TID, 1 hour before meals",
+      "keyActions": [
+        "Empty stomach; give first dose lying down",
+        "Monitor BP, K+, renal function",
+        "Watch angioedema (face/lip swelling) — emergency"
+      ],
+      "nursing": {
+        "before": "Baseline BP — first-dose hypotension is common; give the first dose with the patient lying down if possible.",
+        "administration": "Empty stomach (food reduces absorption).",
+        "monitor": "BP, K+ (hyperkalemia — no salt substitutes), renal function, persistent dry cough, angioedema (face/lip/tongue swelling = emergency).",
+        "holdNotify": "SBP below ordered floor, K+ elevated, any facial/airway swelling.",
+        "contraindication": "Pregnancy (fetal injury), history of ACE-inhibitor angioedema, bilateral renal artery stenosis.",
+        "teaching": "Report a nagging dry cough (may need switch), swelling of lips/face immediately; avoid potassium salt substitutes.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "amlodipine",
+      "generic": "amlodipine",
+      "brand": "Norvasc",
+      "category": "calcium channel blocker",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "2.5–10 mg PO once daily",
+      "keyActions": [
+        "Monitor BP, HR, ankle edema",
+        "Rise slowly; do not stop abruptly",
+        "Oral hygiene (gingival hyperplasia)"
+      ],
+      "nursing": {
+        "monitor": "BP and HR, peripheral edema (common, dose-related), dizziness, headache.",
+        "holdNotify": "Symptomatic hypotension, worsening edema with dyspnea.",
+        "teaching": "Edema of ankles is common — report if marked; rise slowly; do not stop abruptly; good oral hygiene (gingival hyperplasia is possible with CCBs).",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "aspirin",
+      "generic": "aspirin (acetylsalicylic acid)",
+      "brand": "Aspilets",
+      "category": "antiplatelet",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": false,
+      "doseSummary": "ACS: 162–325 mg chewed (non–enteric-coated); prophylaxis 75–100 mg daily",
+      "keyActions": [
+        "Suspected ACS: have patient CHEW non–enteric-coated",
+        "Watch bleeding (stool, gums) & tinnitus",
+        "Take the daily dose with food"
+      ],
+      "nursing": {
+        "administration": "For suspected ACS, have the patient CHEW non–enteric-coated aspirin for fast absorption.",
+        "monitor": "Bleeding (gums, stool, urine, bruising), GI pain, tinnitus (salicylate toxicity sign).",
+        "holdNotify": "Active bleeding, melena, ringing in the ears.",
+        "contraindication": "Children/teens with viral illness (Reye's syndrome), active GI bleed, aspirin allergy/asthma triad.",
+        "teaching": "Take with food for daily use; report black stools; stop per surgeon's instruction before procedures.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "warfarin",
+      "generic": "warfarin",
+      "brand": "Coumadin",
+      "category": "anticoagulant",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": true,
+      "doseSummary": "2–10 mg PO daily, individualized to INR (usual target 2–3)",
+      "keyActions": [
+        "Monitor INR (usual target 2–3)",
+        "Bleeding precautions; keep vitamin K intake consistent",
+        "Antidote: vitamin K"
+      ],
+      "nursing": {
+        "before": "Baseline PT/INR; review for interactions — warfarin interacts with very many drugs and foods.",
+        "monitor": "INR per protocol, bleeding precautions (soft toothbrush, electric razor), Hgb/Hct, occult blood.",
+        "holdNotify": "INR above target range, any active bleeding, falls/head injury.",
+        "antidote": "Vitamin K (phytonadione); severe bleeding per protocol (PCC/FFP)",
+        "contraindication": "Pregnancy (teratogenic), active bleeding.",
+        "teaching": "Keep vitamin K intake CONSISTENT (don't binge or eliminate leafy greens); same time daily; regular INR checks; medical-alert ID; report blood in urine/stool, unusual bruising.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "enoxaparin",
+      "generic": "enoxaparin",
+      "brand": "Clexane / Lovenox",
+      "category": "anticoagulant",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": true,
+      "doseSummary": "Prophylaxis 40 mg subcut daily; treatment 1 mg/kg subcut q12h (renal-adjusted)",
+      "keyActions": [
+        "Deep subcut in abdomen — don't expel air bubble or rub",
+        "Monitor platelets (HIT) & bleeding",
+        "Antidote: protamine (partial)"
+      ],
+      "nursing": {
+        "administration": "Deep subcut into the abdominal 'love handles' (anterolateral wall), alternate sides; do NOT expel the prefilled air bubble; do NOT rub the site; do not aspirate.",
+        "monitor": "Bleeding, platelets (HIT), anti-Xa level if ordered (renal impairment, obesity, pregnancy); renal function.",
+        "holdNotify": "Active bleeding, platelet drop >50%, epidural catheter timing per policy (spinal hematoma risk).",
+        "antidote": "Protamine sulfate (partial reversal)",
+        "teaching": "Bruising at injection sites is common; report unusual bleeding; self-injection technique if going home on it.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "morphine",
+      "generic": "morphine sulfate",
+      "brand": "—",
+      "category": "opioid analgesic",
+      "group": "Pain, sedation & reversal",
+      "highAlert": true,
+      "doseSummary": "2–10 mg IV slow push (over 4–5 min) q3–4h PRN, individualized",
+      "keyActions": [
+        "Check RR & sedation — hold if RR<12 or oversedated",
+        "Push slowly; keep naloxone available",
+        "Prevent constipation; fall precautions"
+      ],
+      "nursing": {
+        "before": "Pain score, respiratory rate and sedation level — hold and notify if RR <12 or oversedated; baseline BP.",
+        "administration": "Dilute and push slowly; have naloxone and resuscitation equipment available.",
+        "monitor": "RR, sedation scale (sedation precedes respiratory depression), BP (hypotension), pain relief, urinary retention, constipation (give prescribed bowel regimen).",
+        "holdNotify": "RR <12, difficult to rouse, SBP below ordered floor.",
+        "antidote": "Naloxone",
+        "teaching": "Call for help before getting up (dizziness/falls); report nausea or itching; constipation prevention.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "naloxone",
+      "generic": "naloxone",
+      "brand": "Narcan",
+      "category": "opioid antagonist",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "0.4–2 mg IV/IM/intranasal, repeat q2–3 min as needed",
+      "keyActions": [
+        "Titrate to breathing, not full arousal",
+        "Watch re-sedation — shorter-acting than opioids",
+        "Reassess RR continuously; repeat PRN"
+      ],
+      "nursing": {
+        "administration": "Titrate to adequate breathing — full reversal also reverses analgesia and can precipitate acute withdrawal.",
+        "monitor": "RR and sedation CONTINUOUSLY after response — naloxone is shorter-acting than most opioids, so re-sedation is common; repeat dosing may be needed. BP, HR, withdrawal signs.",
+        "holdNotify": "Re-sedation, RR dropping again, agitation/withdrawal.",
+        "teaching": "Family/caregiver: the patient must still be observed after waking — the overdose can outlast the antidote.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "diazepam",
+      "generic": "diazepam",
+      "brand": "Valium",
+      "category": "benzodiazepine",
+      "group": "Pain, sedation & reversal",
+      "highAlert": true,
+      "doseSummary": "Status epilepticus: 5–10 mg IV slow (≤5 mg/min), may repeat per protocol",
+      "keyActions": [
+        "Slow IV into a large vein; don't mix in the syringe",
+        "Monitor RR/airway & BP",
+        "Antidote: flumazenil (seizure risk)"
+      ],
+      "nursing": {
+        "administration": "Inject slowly into a large vein (phlebitis/tissue irritation); do NOT mix with other drugs in the same syringe; IM absorption is erratic.",
+        "monitor": "RR and airway (respiratory depression, worse with opioids/alcohol), BP, sedation level, seizure activity.",
+        "holdNotify": "RR <12, hard to rouse, hypotension.",
+        "antidote": "Flumazenil (caution: can provoke seizures in dependent patients)",
+        "teaching": "No driving; avoid alcohol; fall precautions; do not stop long-term use abruptly.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "paracetamol",
+      "generic": "paracetamol (acetaminophen)",
+      "brand": "Biogesic / Tylenol",
+      "category": "analgesic-antipyretic",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "500 mg–1 g PO/IV q4–6h; max 4 g/day adult (lower with hepatic risk/alcohol use)",
+      "keyActions": [
+        "Count ALL sources — max 4 g/day adult",
+        "Watch hepatotoxicity (RUQ pain, jaundice)",
+        "Antidote: N-acetylcysteine"
+      ],
+      "nursing": {
+        "administration": "COUNT ALL SOURCES — many combination cold/pain products contain paracetamol; the daily max is cumulative.",
+        "monitor": "Temperature/pain response; hepatic function with prolonged or high-dose use.",
+        "holdNotify": "Signs of hepatotoxicity: RUQ pain, jaundice, dark urine.",
+        "antidote": "N-acetylcysteine (for overdose, per protocol)",
+        "teaching": "Never exceed the daily maximum; check labels of other medicines for hidden paracetamol; limit alcohol.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "ibuprofen",
+      "brand": "Advil / Medicol",
+      "category": "NSAID",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "200–400 mg PO q4–6h with food; max 1.2 g/day OTC (higher per prescriber)",
+      "keyActions": [
+        "Give with food",
+        "Watch GI bleeding (black stools) & urine output",
+        "Avoid stacking NSAIDs; keep hydrated"
+      ],
+      "nursing": {
+        "administration": "Give with food or milk to reduce GI upset.",
+        "monitor": "GI bleeding (black stools, epigastric pain), renal function/urine output (especially elderly, dehydrated, or on ACE inhibitors/diuretics), BP, edema.",
+        "holdNotify": "GI bleeding signs, oliguria, worsening BP control.",
+        "contraindication": "Active GI bleed/ulcer, third-trimester pregnancy, aspirin-sensitive asthma; caution in cardiac and renal disease.",
+        "teaching": "Take with food; report black stools; avoid stacking with other NSAIDs; hydrate.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "phenytoin",
+      "generic": "phenytoin",
+      "brand": "Dilantin",
+      "category": "anticonvulsant",
+      "group": "CNS & seizure",
+      "highAlert": false,
+      "doseSummary": "Load per protocol; maintenance 300–400 mg/day; level 10–20 mcg/mL",
+      "keyActions": [
+        "IV in NS only, ≤50 mg/min, with inline filter",
+        "Continuous ECG/BP during loading",
+        "Oral hygiene; never stop abruptly; monitor level"
+      ],
+      "nursing": {
+        "administration": "IV: NS ONLY (precipitates in dextrose), ≤50 mg/min, large vein with inline filter — extravasation causes severe injury (purple glove syndrome). Flush before/after.",
+        "monitor": "Phenytoin level, ECG/BP during IV loading, gait/nystagmus/ataxia (toxicity), gum changes, rash (stop if severe — SJS risk).",
+        "holdNotify": "Toxicity signs, bradycardia/hypotension during infusion, rash.",
+        "teaching": "Meticulous oral hygiene and dental visits (gingival hyperplasia); never stop abruptly (status epilepticus); reduces hormonal contraceptive effectiveness; same brand/timing daily.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "mannitol",
+      "generic": "mannitol",
+      "brand": "Osmitrol",
+      "category": "osmotic diuretic",
+      "group": "CNS & seizure",
+      "highAlert": false,
+      "doseSummary": "0.25–1 g/kg IV over 30–60 min for raised ICP, per protocol",
+      "keyActions": [
+        "Use an inline filter (crystallizes); strict I&O",
+        "Monitor neuro/ICP, osmolality, electrolytes",
+        "Watch pulmonary edema/HF (crackles)"
+      ],
+      "nursing": {
+        "before": "Inspect the solution — mannitol crystallizes; warm to dissolve and ALWAYS use an inline filter. Baseline neuro status, electrolytes, osmolality. Insert urinary catheter for strict I&O.",
+        "monitor": "Neuro status/ICP response, strict hourly I&O, serum osmolality and electrolytes, lungs — can precipitate pulmonary edema/HF as it pulls fluid intravascularly.",
+        "holdNotify": "Anuria/no diuretic response, crackles/dyspnea, osmolality above protocol ceiling.",
+        "contraindication": "Anuria, severe dehydration, active intracranial bleeding (relative, per order).",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "salbutamol",
+      "generic": "salbutamol (albuterol)",
+      "brand": "Ventolin",
+      "category": "bronchodilator",
+      "group": "Respiratory",
+      "highAlert": false,
+      "doseSummary": "Neb 2.5 mg PRN/q4–6h; MDI 1–2 puffs q4–6h PRN (rescue)",
+      "keyActions": [
+        "Give before an inhaled steroid; use a spacer",
+        "Assess lung sounds/peak flow before & after",
+        "Watch HR, tremor, K+ with frequent nebs"
+      ],
+      "nursing": {
+        "administration": "If used with an inhaled corticosteroid, give salbutamol FIRST (opens airways), wait, then the steroid. Use a spacer with MDIs.",
+        "monitor": "Lung sounds and peak flow before/after, HR (tachycardia), tremor, potassium with frequent/continuous nebs (drives K+ into cells).",
+        "holdNotify": "Paradoxical bronchospasm, chest pain, marked tachycardia.",
+        "teaching": "This is the RESCUE inhaler — carry it always; correct MDI-spacer technique; increasing use means worsening control — see the provider.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "hydrocortisone",
+      "generic": "hydrocortisone",
+      "brand": "Solu-Cortef",
+      "category": "corticosteroid",
+      "group": "Endocrine & diabetes",
+      "highAlert": false,
+      "doseSummary": "100 mg IV q8h (stress dosing/adrenal crisis per protocol); PO doses vary",
+      "keyActions": [
+        "Monitor glucose, BP, K+",
+        "Never stop long-term steroids abruptly — taper",
+        "Infection signs may be masked"
+      ],
+      "nursing": {
+        "administration": "IV push slowly or infuse per label; give PO doses with food; morning dosing mimics diurnal rhythm.",
+        "monitor": "Blood glucose (hyperglycemia — including non-diabetics), BP, K+ (hypokalemia), signs of infection (may be MASKED — fever may be absent), GI bleeding, mood changes.",
+        "holdNotify": "Glucose persistently elevated, GI bleeding signs, signs of infection.",
+        "teaching": "NEVER stop long-term steroids abruptly (adrenal crisis) — always taper; take with food; report black stools; expect possible mood/sleep changes; medical-alert ID for chronic use.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ceftriaxone",
+      "generic": "ceftriaxone",
+      "brand": "Rocephin",
+      "category": "antibiotic (3rd-gen cephalosporin)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "1–2 g IV/IM q24h (q12h for meningitis per protocol)",
+      "keyActions": [
+        "Check allergy (penicillin cross-reactivity)",
+        "Never co-infuse with calcium-containing solutions",
+        "Watch for C. difficile diarrhea"
+      ],
+      "nursing": {
+        "before": "Allergy history — cross-reactivity with penicillin allergy is low but real; clarify severe penicillin reactions. Obtain cultures before the first dose when ordered.",
+        "administration": "NEVER mix or co-infuse with calcium-containing solutions (fatal precipitates in neonates; separate lines/flush in others per policy). IM: dilute per policy (lidocaine diluent is common — verify).",
+        "monitor": "Hypersensitivity, IV site, diarrhea — watch for C. difficile (profuse/watery), superinfection (thrush).",
+        "holdNotify": "Rash/anaphylaxis, severe diarrhea.",
+        "teaching": "Complete the full course; report watery diarrhea even after finishing.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "vancomycin-iv",
+      "generic": "vancomycin",
+      "brand": "—",
+      "category": "antibiotic (glycopeptide)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "15–20 mg/kg IV q8–12h, adjusted to levels (trough/AUC per policy)",
+      "keyActions": [
+        "Infuse over ≥60 min (slow for red-man flushing)",
+        "Monitor trough, renal function, hearing",
+        "Watch the IV site (irritant)"
+      ],
+      "nursing": {
+        "administration": "Infuse over AT LEAST 60 minutes — rapid infusion causes vancomycin flushing ('red man') syndrome: flushing, pruritus, hypotension. Slow the rate if it occurs.",
+        "monitor": "Trough level before the dose per policy, renal function (creatinine, urine output — nephrotoxic), hearing/tinnitus (ototoxic), IV site (irritant).",
+        "holdNotify": "Rising creatinine, hearing changes, trough above target.",
+        "teaching": "Report ringing in the ears or decreased hearing immediately.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "gentamicin",
+      "generic": "gentamicin",
+      "brand": "—",
+      "category": "antibiotic (aminoglycoside)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "Conventional 1–2.5 mg/kg q8h or extended-interval 5–7 mg/kg q24h, by levels",
+      "keyActions": [
+        "Monitor peak/trough levels",
+        "Watch nephrotoxicity (creatinine, urine output)",
+        "Watch ototoxicity (tinnitus, vertigo) — may be permanent"
+      ],
+      "nursing": {
+        "before": "Baseline renal function and hearing assessment; weight for dosing.",
+        "monitor": "Peak and trough levels per policy, creatinine and urine output (nephrotoxicity — usually reversible), tinnitus/vertigo/hearing loss (ototoxicity — often IRREVERSIBLE), vestibular signs.",
+        "holdNotify": "Trough elevated, creatinine rising, any hearing/balance changes.",
+        "teaching": "Report ringing ears, dizziness, or fullness in the head immediately; keep hydrated.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "metoclopramide",
+      "generic": "metoclopramide",
+      "brand": "Plasil / Reglan",
+      "category": "antiemetic / prokinetic",
+      "group": "Gastrointestinal",
+      "highAlert": false,
+      "doseSummary": "10 mg PO/IV q6–8h, 30 min before meals and at bedtime",
+      "keyActions": [
+        "Give 30 min before meals; slow IV push",
+        "Watch extrapyramidal signs (restlessness, dystonia)",
+        "Avoid in GI obstruction / Parkinson's"
+      ],
+      "nursing": {
+        "administration": "Give 30 minutes before meals (prokinetic effect). IV push slowly over 1–2 min (rapid push causes intense restlessness).",
+        "monitor": "Extrapyramidal symptoms — restlessness (akathisia), acute dystonia (face/neck spasms), and with use >12 weeks, tardive dyskinesia (boxed warning). Drowsiness.",
+        "holdNotify": "Any involuntary movements, severe restlessness.",
+        "contraindication": "GI obstruction, perforation, or hemorrhage; Parkinson's disease; seizure disorder.",
+        "teaching": "Report uncontrollable movements or restlessness immediately; avoid driving until effects known.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "omeprazole",
+      "generic": "omeprazole",
+      "brand": "Losec / Prilosec",
+      "category": "proton pump inhibitor",
+      "group": "Gastrointestinal",
+      "highAlert": false,
+      "doseSummary": "20–40 mg PO once daily, 30–60 min before breakfast",
+      "keyActions": [
+        "Swallow capsule whole, before breakfast",
+        "Long-term: monitor Mg/B12; watch C. diff diarrhea",
+        "Report watery diarrhea"
+      ],
+      "nursing": {
+        "administration": "Swallow delayed-release capsules whole — do not crush or chew (capsule contents may be sprinkled on soft food per label if needed).",
+        "monitor": "Symptom relief; with long-term use: magnesium level, B12, fracture risk, C. difficile-associated diarrhea.",
+        "holdNotify": "Severe diarrhea, signs of hypomagnesemia (tremor, cramps, dysrhythmia).",
+        "teaching": "Take before the first meal; long-term use only under provider guidance; report watery diarrhea.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "potassium-chloride",
+      "generic": "potassium chloride (KCl)",
+      "brand": "Kalium / K-Dur",
+      "category": "electrolyte",
+      "group": "Fluids & electrolytes",
+      "highAlert": true,
+      "doseSummary": "IV: diluted and pump-controlled ONLY, commonly ≤10 mEq/hr peripherally per policy; PO with food and a full glass of water",
+      "keyActions": [
+        "NEVER IV push — always diluted on a pump",
+        "Verify urine output first; ≤10 mEq/hr peripheral per policy",
+        "Monitor K+, ECG, IV site (burning)"
+      ],
+      "nursing": {
+        "before": "Verify urine output before giving (risk of hyperkalemia in oliguria/renal failure). Verify dilution and rate against policy.",
+        "administration": "NEVER IV push — fatal. Always diluted, always on an infusion pump; higher concentrations/rates need a central line and ECG monitoring per policy. KCl is a vesicant-like irritant — check the IV site frequently.",
+        "monitor": "Serum K+, ECG with higher rates, IV site (burning — slow the rate per policy), urine output.",
+        "holdNotify": "Oliguria, K+ above range, ECG changes (peaked T waves), site pain/infiltration.",
+        "teaching": "Take oral K+ with food and water, sitting upright; do not crush extended-release tablets; don't use salt substitutes on top of supplements.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "calcium-gluconate",
+      "generic": "calcium gluconate",
+      "brand": "—",
+      "category": "electrolyte",
+      "group": "Fluids & electrolytes",
+      "highAlert": false,
+      "doseSummary": "1–2 g (10–20 mL of 10%) IV slow, per protocol",
+      "keyActions": [
+        "Slow IV via a large vein; ECG during",
+        "Don't mix with ceftriaxone/phosphate",
+        "Antidote for magnesium toxicity — keep at bedside"
+      ],
+      "nursing": {
+        "administration": "IV slowly (rapid push → bradycardia/arrest); preferably via large vein — extravasation causes tissue necrosis. Do NOT mix with ceftriaxone or phosphate-containing solutions (precipitates).",
+        "monitor": "ECG during IV administration, calcium level, IV site closely, BP.",
+        "holdNotify": "Bradycardia, dysrhythmia, site pain/swelling.",
+        "teaching": "Used as the antidote for magnesium sulfate toxicity and for cardiac protection in hyperkalemia — keep at bedside during mag infusions per protocol.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "oxytocin",
+      "generic": "oxytocin",
+      "brand": "Syntocinon / Pitocin",
+      "category": "oxytocic",
+      "group": "Obstetric",
+      "highAlert": true,
+      "doseSummary": "Induction: low-dose titration via pump per protocol; postpartum hemorrhage: 10–40 units in 1 L per protocol",
+      "keyActions": [
+        "IV piggyback on a pump; never leave unmonitored",
+        "Continuous FHR + contraction pattern & resting tone",
+        "STOP for tachysystole or non-reassuring FHR"
+      ],
+      "nursing": {
+        "before": "Baseline maternal VS, fetal heart rate (FHR), contraction pattern. IV piggyback into a mainline, ALWAYS on an infusion pump.",
+        "administration": "Titrate per protocol to adequate labor; never leave unmonitored.",
+        "monitor": "Contractions — frequency, duration, intensity, and RESTING TONE — and continuous FHR. Watch for tachysystole (>5 contractions/10 min) and non-reassuring FHR. Prolonged use: water intoxication (oxytocin is antidiuretic) — headache, confusion, hyponatremia. Postpartum: fundus and lochia.",
+        "holdNotify": "STOP the infusion for tachysystole or non-reassuring FHR; reposition, fluids, O2 per protocol, notify provider immediately.",
+        "teaching": "Explain the goal contraction pattern and why continuous monitoring is needed.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "amoxicillin",
+      "brand": "Amoxil",
+      "category": "antibiotic (penicillin)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "250–500 mg PO q8h (or 500–875 mg q12h)",
+      "keyActions": [
+        "Ask about penicillin allergy before the first dose",
+        "Give around the clock; finish the full course",
+        "Watch rash/anaphylaxis & diarrhea (C. difficile)"
+      ],
+      "nursing": {
+        "before": "Allergy history (penicillin/cephalosporin); obtain cultures before the first dose if ordered.",
+        "administration": "PO with or without food; space doses evenly.",
+        "monitor": "Hypersensitivity (rash, wheeze, anaphylaxis), diarrhea (C. difficile), superinfection (thrush).",
+        "holdNotify": "Rash, facial/airway swelling, severe watery diarrhea.",
+        "teaching": "Finish the entire course; report rash or watery diarrhea; take at evenly spaced times.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "co-amoxiclav",
+      "generic": "amoxicillin–clavulanate",
+      "brand": "Augmentin",
+      "category": "antibiotic (penicillin + β-lactamase inhibitor)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "625 mg PO q8h or 1 g q12h",
+      "keyActions": [
+        "Check penicillin allergy first",
+        "Give at the start of a meal to cut GI upset",
+        "Watch diarrhea (C. diff) & rash"
+      ],
+      "nursing": {
+        "administration": "Take at the start of a meal to reduce GI upset/diarrhea.",
+        "monitor": "GI upset/diarrhea (clavulanate), hypersensitivity, LFTs with prolonged use.",
+        "holdNotify": "Severe diarrhea, rash, jaundice.",
+        "teaching": "Take with food; finish the course; report watery diarrhea.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "azithromycin",
+      "generic": "azithromycin",
+      "brand": "Zithromax",
+      "category": "antibiotic (macrolide)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "500 mg PO day 1, then 250 mg daily ×4 (or 500 mg daily)",
+      "keyActions": [
+        "Monitor ECG — QT prolongation risk",
+        "Check other QT drugs / low K+/Mg",
+        "Expect GI upset"
+      ],
+      "nursing": {
+        "monitor": "QT prolongation/arrhythmia (esp. with other QT drugs, low K+/Mg), GI upset, LFTs.",
+        "holdNotify": "Palpitations/syncope, severe diarrhea.",
+        "teaching": "Report palpitations; finish the course; GI upset is common.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "ciprofloxacin",
+      "brand": "Cipro",
+      "category": "antibiotic (fluoroquinolone)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "250–750 mg PO q12h; IV 400 mg q8–12h",
+      "keyActions": [
+        "Separate from dairy/antacids/iron by ≥2 h",
+        "Watch tendon pain (rupture) & QT",
+        "Encourage fluids; photosensitivity"
+      ],
+      "nursing": {
+        "administration": "Do NOT give with dairy, antacids, or iron/zinc (chelation) — separate ≥2 h. IV over 60 min.",
+        "monitor": "Tendon pain/rupture (elderly, steroids), QT prolongation, CNS effects, blood glucose, C. difficile.",
+        "holdNotify": "Tendon pain, palpitations, confusion/seizure, severe diarrhea.",
+        "teaching": "Avoid strong sun (photosensitivity); report tendon/joint pain; hydrate; separate from antacids/dairy.",
+        "contraindication": "Caution: pregnancy/children, myasthenia gravis, aortic aneurysm risk.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "metronidazole",
+      "generic": "metronidazole",
+      "brand": "Flagyl",
+      "category": "antibiotic / antiprotozoal (nitroimidazole)",
+      "group": "Antibiotics & antimicrobials",
+      "highAlert": false,
+      "doseSummary": "500 mg PO/IV q8h (anaerobes, C. difficile, protozoa)",
+      "keyActions": [
+        "NO alcohol during + 3 days after (disulfiram reaction)",
+        "Expect metallic taste; watch neuropathy",
+        "Give with food for GI upset"
+      ],
+      "nursing": {
+        "administration": "With food; IV over 30–60 min.",
+        "monitor": "GI upset, metallic taste, peripheral neuropathy/CNS with prolonged use, dark urine (harmless).",
+        "holdNotify": "Numbness/tingling, seizures, severe rash.",
+        "teaching": "Absolutely no alcohol during and 3 days after (severe flushing/vomiting); metallic taste and darker urine are expected.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "metformin",
+      "generic": "metformin",
+      "brand": "Glucophage",
+      "category": "antidiabetic (biguanide)",
+      "group": "Endocrine & diabetes",
+      "highAlert": false,
+      "doseSummary": "500 mg PO BID–TID with meals; max ~2–2.5 g/day",
+      "keyActions": [
+        "Give with meals (GI upset)",
+        "Hold 48 h around IV contrast (lactic acidosis/renal)",
+        "Monitor renal function; no hypoglycemia when used alone"
+      ],
+      "nursing": {
+        "monitor": "Renal function (eGFR), GI tolerance, rare lactic acidosis (malaise, myalgia, dyspnea), B12 with long-term use.",
+        "holdNotify": "Signs of lactic acidosis; falling eGFR.",
+        "teaching": "Take with food; limit alcohol; tell the team before any contrast scan or surgery.",
+        "contraindication": "Significant renal impairment, acute illness/dehydration, contrast procedures.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "insulin glargine",
+      "brand": "Lantus",
+      "category": "antidiabetic (long-acting insulin)",
+      "group": "Endocrine & diabetes",
+      "highAlert": true,
+      "doseSummary": "Subcut once daily, individualized basal dose — do NOT give IV",
+      "keyActions": [
+        "Subcut only — never IV; rotate sites",
+        "Do NOT mix with other insulins in a syringe",
+        "Independent double-check; watch hypoglycemia"
+      ],
+      "nursing": {
+        "administration": "Subcut at the same time daily; rotate sites; long-acting — never IV; do not mix with other insulins.",
+        "monitor": "Blood glucose, hypoglycemia (esp. missed meals), injection sites (lipohypertrophy).",
+        "holdNotify": "Hypoglycemia; NPO status without orders.",
+        "teaching": "Same time daily; recognize/treat hypoglycemia (15 g fast carbs); rotate sites; don't mix with other insulin.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "gliclazide",
+      "generic": "gliclazide",
+      "brand": "Diamicron",
+      "category": "antidiabetic (sulfonylurea)",
+      "group": "Endocrine & diabetes",
+      "highAlert": false,
+      "doseSummary": "40–320 mg PO daily with breakfast (MR forms once daily)",
+      "keyActions": [
+        "Give with breakfast — HYPOGLYCEMIA risk (skipped meals/elderly)",
+        "Teach hypoglycemia signs & treatment",
+        "Limit alcohol"
+      ],
+      "nursing": {
+        "monitor": "Blood glucose, hypoglycemia (unlike metformin, sulfonylureas can cause it), weight.",
+        "holdNotify": "Hypoglycemia; NPO without a coverage plan.",
+        "teaching": "Eat regular meals; carry fast sugar; recognize hypoglycemia; limit alcohol.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "levothyroxine",
+      "brand": "Euthyrox / Synthroid",
+      "category": "thyroid hormone",
+      "group": "Endocrine & diabetes",
+      "highAlert": false,
+      "doseSummary": "Individualized PO once daily on an empty stomach",
+      "keyActions": [
+        "Empty stomach, same time AM; wait 30–60 min before food",
+        "Separate from calcium/iron/antacids by 4 h",
+        "Monitor TSH; watch over-replacement (palpitations)"
+      ],
+      "nursing": {
+        "administration": "Morning, empty stomach, 30–60 min before breakfast; keep the same brand.",
+        "monitor": "TSH/T4 per schedule, HR/weight, signs of over- (palpitations, heat intolerance) or under-replacement.",
+        "holdNotify": "Chest pain, palpitations, tremor.",
+        "teaching": "Lifelong, same time daily, empty stomach; separate from calcium/iron by 4 h; don't switch brands without checking.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "dexamethasone",
+      "generic": "dexamethasone",
+      "brand": "Decadron",
+      "category": "corticosteroid",
+      "group": "Endocrine & diabetes",
+      "highAlert": false,
+      "doseSummary": "Indication-specific (e.g., 4–10 mg IV/PO); taper if prolonged",
+      "keyActions": [
+        "Monitor glucose, BP, K+",
+        "Never stop a long course abruptly — taper",
+        "Infection signs may be masked; give with food"
+      ],
+      "nursing": {
+        "monitor": "Blood glucose (hyperglycemia even in non-diabetics), BP, K+, infection (masked), mood/sleep, GI bleeding with prolonged use.",
+        "holdNotify": "Persistent hyperglycemia, GI bleeding, signs of infection.",
+        "teaching": "Take with food; never stop long courses abruptly; report black stools or mood changes; medical-alert ID if chronic.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "losartan",
+      "generic": "losartan",
+      "brand": "Cozaar",
+      "category": "antihypertensive (ARB)",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "25–100 mg PO daily",
+      "keyActions": [
+        "Monitor BP, K+, renal function",
+        "Watch angioedema (rare) — facial/lip swelling",
+        "No potassium salt substitutes"
+      ],
+      "nursing": {
+        "monitor": "BP, K+ (hyperkalemia), renal function, dizziness.",
+        "holdNotify": "Symptomatic hypotension, hyperkalemia, facial/airway swelling.",
+        "teaching": "Rise slowly; avoid potassium salt substitutes; pregnancy is contraindicated; don't stop abruptly.",
+        "contraindication": "Pregnancy (fetal injury).",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "atorvastatin",
+      "brand": "Lipitor",
+      "category": "antilipemic (statin)",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "10–80 mg PO once daily",
+      "keyActions": [
+        "Report muscle pain/weakness (rhabdomyolysis)",
+        "Monitor LFTs; avoid grapefruit",
+        "Continue diet & exercise"
+      ],
+      "nursing": {
+        "monitor": "Muscle pain/weakness (myopathy/rhabdo — check CK if symptomatic), LFTs, lipid panel.",
+        "holdNotify": "Unexplained muscle pain, dark urine, jaundice.",
+        "teaching": "Report muscle aches/dark urine; avoid grapefruit juice; pregnancy contraindicated.",
+        "contraindication": "Active liver disease, pregnancy.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "hydrochlorothiazide",
+      "brand": "HCTZ / Microzide",
+      "category": "antihypertensive (thiazide diuretic)",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "12.5–25 mg PO daily in the morning",
+      "keyActions": [
+        "Give in the morning; monitor K+ (low), glucose & uric acid",
+        "Watch BP & orthostasis",
+        "Photosensitivity"
+      ],
+      "nursing": {
+        "monitor": "K+ (hypokalemia), Na+, glucose, uric acid (gout), BP/orthostasis, renal function.",
+        "holdNotify": "Low K+, symptomatic hypotension, gout flare.",
+        "teaching": "Take in the morning; potassium-rich foods unless restricted; rise slowly; sun protection.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "isosorbide-dinitrate",
+      "generic": "isosorbide dinitrate",
+      "brand": "Isordil",
+      "category": "antianginal (nitrate)",
+      "group": "Cardiovascular",
+      "highAlert": false,
+      "doseSummary": "PO per order; sublingual for acute angina",
+      "keyActions": [
+        "Keep a daily nitrate-free interval (tolerance)",
+        "Headache common; check BP & hold if low",
+        "NO PDE-5 inhibitors (sildenafil) — severe hypotension"
+      ],
+      "nursing": {
+        "monitor": "BP, HR, headache (common), chest-pain relief.",
+        "holdNotify": "SBP below floor, worsening hypotension/syncope.",
+        "teaching": "Sit when taking; treat headache with acetaminophen; never combine with erectile-dysfunction drugs; keep a nitrate-free period.",
+        "contraindication": "Concurrent PDE-5 inhibitors (sildenafil/tadalafil).",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "clopidogrel",
+      "brand": "Plavix",
+      "category": "antiplatelet",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": false,
+      "doseSummary": "75 mg PO daily (300–600 mg loading per protocol)",
+      "keyActions": [
+        "Bleeding precautions",
+        "Do NOT stop before procedures without advice (stent thrombosis)",
+        "Watch bruising/bleeding"
+      ],
+      "nursing": {
+        "monitor": "Bleeding (stool, gums, bruising), Hgb/Hct.",
+        "holdNotify": "Active bleeding, melena.",
+        "teaching": "Don't stop abruptly — confirm with cardiology; report unusual bleeding; tell dentists/surgeons.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "rivaroxaban",
+      "generic": "rivaroxaban",
+      "brand": "Xarelto",
+      "category": "anticoagulant (DOAC, factor Xa inhibitor)",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": true,
+      "doseSummary": "15–20 mg PO daily WITH food (indication-specific)",
+      "keyActions": [
+        "Take with food (20 mg) for absorption",
+        "Bleeding precautions; don't double up a missed dose",
+        "Antidote: andexanet alfa (where available)"
+      ],
+      "nursing": {
+        "monitor": "Bleeding (no routine level needed), renal function, Hgb.",
+        "holdNotify": "Active bleeding; spinal/epidural procedures (hematoma risk).",
+        "teaching": "Take with the evening meal; don't stop abruptly; report bleeding/black stools; carry an anticoagulant alert.",
+        "antidote": "Andexanet alfa (specific reversal, where available)",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "tramadol",
+      "generic": "tramadol",
+      "brand": "Ultram",
+      "category": "opioid analgesic (weak)",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "50–100 mg PO q4–6h PRN; max 400 mg/day",
+      "keyActions": [
+        "Watch sedation/RR; lowers seizure threshold",
+        "Serotonin syndrome risk with SSRIs/SNRIs",
+        "Avoid alcohol; fall precautions"
+      ],
+      "nursing": {
+        "monitor": "Pain, RR/sedation, seizures (lowers threshold), serotonin syndrome (agitation, clonus, fever) with other serotonergics.",
+        "holdNotify": "Oversedation, RR<12, seizure, serotonin syndrome.",
+        "teaching": "No alcohol; caution driving; report tremor/agitation; don't exceed the max.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ketorolac",
+      "generic": "ketorolac",
+      "brand": "Toradol",
+      "category": "NSAID (injectable analgesic)",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "IV/IM 15–30 mg q6h; max 5 days total",
+      "keyActions": [
+        "Limit to ≤5 days (GI bleed, renal, bleeding)",
+        "Monitor renal/urine output & GI bleeding",
+        "Not with other NSAIDs"
+      ],
+      "nursing": {
+        "monitor": "GI bleeding (black stools), renal function/urine output, bleeding/bruising, BP.",
+        "holdNotify": "GI bleeding, oliguria, rising creatinine.",
+        "teaching": "Short-term only; report black stools or decreased urine; avoid other NSAIDs/alcohol.",
+        "contraindication": "Active GI bleed, renal impairment, bleeding risk, peri-op CABG.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "midazolam",
+      "generic": "midazolam",
+      "brand": "Versed",
+      "category": "benzodiazepine (sedation)",
+      "group": "Pain, sedation & reversal",
+      "highAlert": true,
+      "doseSummary": "Procedural sedation: titrate small IV doses per protocol",
+      "keyActions": [
+        "Continuous RR/SpO2/BP; flumazenil + airway ready",
+        "Titrate slowly — respiratory depression",
+        "Potentiates opioids — use lower doses"
+      ],
+      "nursing": {
+        "before": "Continuous SpO2, RR, BP; suction, oxygen, bag-valve-mask, and flumazenil available; verify NPO.",
+        "administration": "Titrate small IV increments slowly; potentiates opioids.",
+        "monitor": "Respiratory depression/apnea, sedation depth, BP.",
+        "holdNotify": "RR<12, apnea, hypotension, oversedation.",
+        "antidote": "Flumazenil (caution: seizures in dependence)",
+        "teaching": "Amnesia for the procedure is expected; no driving 24 h; arrange an escort.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "haloperidol",
+      "generic": "haloperidol",
+      "brand": "Haldol",
+      "category": "antipsychotic (typical)",
+      "group": "Pain, sedation & reversal",
+      "highAlert": false,
+      "doseSummary": "Agitation/delirium: 0.5–5 mg PO/IM per order",
+      "keyActions": [
+        "Monitor ECG (QT prolongation)",
+        "Watch extrapyramidal symptoms & NMS",
+        "Fall precautions; reassess agitation/safety"
+      ],
+      "nursing": {
+        "monitor": "QT/ECG, extrapyramidal symptoms (rigidity, dystonia, restlessness), neuroleptic malignant syndrome (fever, rigidity, altered mental status), sedation.",
+        "holdNotify": "QT prolongation, EPS, fever + rigidity (NMS).",
+        "teaching": "Report stiffness, restlessness, or fever; rise slowly; avoid alcohol.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ipratropium",
+      "generic": "ipratropium",
+      "brand": "Atrovent",
+      "category": "bronchodilator (anticholinergic)",
+      "group": "Respiratory",
+      "highAlert": false,
+      "doseSummary": "Neb 500 mcg q6–8h; often combined with salbutamol",
+      "keyActions": [
+        "Often given WITH salbutamol (combo neb)",
+        "Keep mist out of the eyes (mydriasis)",
+        "Dry mouth — oral care"
+      ],
+      "nursing": {
+        "monitor": "Lung sounds, respiratory effort, HR; dry mouth.",
+        "holdNotify": "Paradoxical bronchospasm, eye pain/blurred vision.",
+        "teaching": "Rinse mouth; protect eyes from the mist (esp. glaucoma); it's maintenance, not the fastest rescue.",
+        "contraindication": "Caution in narrow-angle glaucoma, BPH/urinary retention.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "ondansetron",
+      "generic": "ondansetron",
+      "brand": "Zofran",
+      "category": "antiemetic (5-HT3 antagonist)",
+      "group": "Gastrointestinal",
+      "highAlert": false,
+      "doseSummary": "4–8 mg PO/IV q8h PRN nausea",
+      "keyActions": [
+        "Monitor ECG — QT prolongation (push IV slowly)",
+        "Watch constipation & headache",
+        "Check other QT drugs / low K+/Mg"
+      ],
+      "nursing": {
+        "monitor": "QT prolongation (dilute/push IV slowly), constipation, headache.",
+        "holdNotify": "Palpitations/syncope.",
+        "teaching": "Report palpitations; headache/constipation are common; ODT melts on the tongue.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "famotidine",
+      "generic": "famotidine",
+      "brand": "Pepcid",
+      "category": "H2 receptor antagonist",
+      "group": "Gastrointestinal",
+      "highAlert": false,
+      "doseSummary": "20–40 mg PO/IV daily–BID",
+      "keyActions": [
+        "Give before meals / at bedtime",
+        "Dose-adjust in renal impairment",
+        "Separate from antacids by ~1 h"
+      ],
+      "nursing": {
+        "monitor": "Symptom relief; renal function (dose-adjust); rare confusion in elderly/renal.",
+        "holdNotify": "Persistent symptoms, black/tarry stools (possible bleed).",
+        "teaching": "May take with or without food; report black stools; separate from antacids by ~1 h.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "levetiracetam",
+      "generic": "levetiracetam",
+      "brand": "Keppra",
+      "category": "anticonvulsant",
+      "group": "CNS & seizure",
+      "highAlert": false,
+      "doseSummary": "500 mg PO/IV BID, titrated (IV over 15 min)",
+      "keyActions": [
+        "Never stop abruptly (seizures)",
+        "Monitor mood/behavior changes",
+        "Renal dose adjustment"
+      ],
+      "nursing": {
+        "monitor": "Seizure frequency, mood/behavior changes (irritability, depression, rare suicidality), drowsiness, renal function.",
+        "holdNotify": "Mood/behavior change, increased seizures.",
+        "teaching": "Take consistently; never stop abruptly; report mood changes; caution driving until stable.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "sodium-bicarbonate",
+      "generic": "sodium bicarbonate",
+      "brand": "—",
+      "category": "alkalinizing agent / electrolyte",
+      "group": "Fluids & electrolytes",
+      "highAlert": false,
+      "doseSummary": "Severe metabolic acidosis / hyperkalemia / some overdoses: per ABG/protocol",
+      "keyActions": [
+        "Dose by ABG/protocol; flush line (precipitates with calcium)",
+        "Monitor ABG, K+, Na+",
+        "Watch fluid overload & extravasation (irritant)"
+      ],
+      "nursing": {
+        "monitor": "ABG/pH, K+ (falls as acidosis corrects), Na+, fluid overload/hypernatremia, IV site (irritant).",
+        "holdNotify": "Overcorrection (alkalosis), low K+, infiltration.",
+        "teaching": "Used for specific emergencies; flush the line separately from calcium-containing drugs.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "glucagon",
+      "generic": "glucagon",
+      "brand": "GlucaGen",
+      "category": "antihypoglycemic / antidote",
+      "group": "Emergency & antidotes",
+      "highAlert": false,
+      "doseSummary": "Severe hypoglycemia: 1 mg IM/SC/IV; beta-blocker overdose per protocol",
+      "keyActions": [
+        "Give IM/SC when no IV access for hypoglycemia",
+        "Turn patient on the side (vomiting); recheck glucose",
+        "Give carbs once awake — effect is brief"
+      ],
+      "nursing": {
+        "monitor": "Blood glucose, level of consciousness, nausea/vomiting.",
+        "holdNotify": "No response in ~15 min (needs IV dextrose).",
+        "teaching": "Position on the side (may vomit); eat carbs once alert; teach family to use the home kit.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    }
+  ]
+}

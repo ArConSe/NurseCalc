@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Soft, low-glare surfaces — comfortable for long study/clinical sessions. */
+  body {
+    @apply text-slate-700 antialiased dark:text-slate-200;
+    background-color: #f4f6f9; /* gentle off-white, not stark #fff */
+  }
+  .dark body {
+    background-color: #0b1220; /* eased dark, not pure black */
+    background-image: radial-gradient(48rem 48rem at 50% -18rem, rgba(13, 148, 136, 0.08), transparent);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* ---- form controls ---------------------------------------------------- */
+  .nc-input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base text-slate-800
+      placeholder-slate-400 transition focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-500/30
+      dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:placeholder-slate-500;
+  }
+  .nc-label {
+    @apply mb-1 block text-sm font-medium text-slate-600 dark:text-slate-300;
+  }
+  .section-label {
+    @apply text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500;
+  }
+
+  /* ---- surfaces --------------------------------------------------------- */
+  .nc-card {
+    @apply rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.05);
+  }
+
+  /* ---- buttons ---------------------------------------------------------- */
+  .nc-btn {
+    @apply rounded-xl bg-teal-600 px-4 py-2.5 font-semibold text-white shadow-sm transition
+      hover:bg-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-400 disabled:opacity-50;
+  }
+  .nc-btn-ghost {
+    @apply rounded-xl border border-slate-300 px-4 py-2.5 font-medium transition
+      hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800;
+  }
+  .icon-btn {
+    @apply grid h-9 w-9 place-items-center rounded-lg text-slate-500 transition
+      hover:bg-slate-100 hover:text-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200;
+  }
+
+  /* ---- toggles ---------------------------------------------------------- */
+  .nc-toggle {
+    @apply rounded-lg px-3 py-1.5 text-sm font-semibold transition;
+  }
+  .nc-toggle-on {
+    @apply bg-teal-600 text-white shadow-sm;
+  }
+  .nc-toggle-off {
+    @apply text-slate-600 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-700;
+  }
+
+  /* ---- home grid card --------------------------------------------------- */
+  .tool-card {
+    @apply flex w-full items-center gap-3 rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left
+      transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md
+      active:translate-y-0
+      focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40
+      dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-500/50;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.05);
+  }
+  .tool-card-icon {
+    @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-teal-50 text-teal-600
+      dark:bg-teal-500/10 dark:text-teal-300;
+  }
+
+  /* ---- bottom tab bar --------------------------------------------------- */
+  .nav-item {
+    @apply flex flex-col items-center gap-0.5 py-2.5 text-xs font-medium text-slate-500
+      transition hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200;
+  }
+  .nav-item-active {
+    @apply text-teal-600 dark:text-teal-300;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Harmonize the remaining Tailwind-styled surfaces (Home grid, Drug Guide,
+   bottom nav) with the NurseCalc design system. Unlayered so these win over
+   the Tailwind component layer above.
+   ------------------------------------------------------------------------- */
+.nc-input:focus {
+  border-color: var(--nc-blue);
+  box-shadow: var(--focus-shadow);
+}
+.section-label {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+  color: var(--nc-muted);
+}
+.tool-card {
+  border-color: var(--nc-border);
+  border-radius: var(--radius-lg);
+}
+.tool-card:hover {
+  border-color: var(--nc-blue);
+  box-shadow: var(--shadow-md);
+}
+.tool-card-icon {
+  background: var(--nc-blue-soft);
+  color: var(--nc-blue-deep);
+  border-radius: var(--radius-md);
+}
+.nav-item-active {
+  color: var(--nc-blue-deep);
+}

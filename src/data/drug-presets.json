@@ -1,0 +1,539 @@
+{
+  "_meta": {
+    "purpose": "Seed presets for the NurseCalc Titration screen + Nursing Considerations cards.",
+    "sourcing": "Grounded in OPEN, freely available references: U.S. FDA prescribing information (DailyMed / openFDA), Open RN 'Nursing Pharmacology' (CC BY), StatPearls, MedlinePlus, the WHO Model Formulary, and AHA ACLS guidelines for the cardiac drips. Dose ranges, antidotes, and high-alert handling spot-verified against these sources (2025-2026). Nursing considerations are PARAPHRASED — no copyrighted monograph text is reproduced. Standard concentrations are institution-variable presets; the prescriber's order and facility policy always override. Pediatric dosing defers to a pediatric reference.",
+    "doseModes": {
+      "mcgKgMin": "use doseToRateWeight / rateToDoseWeight",
+      "mcgMin": "use doseToRateMcgMin",
+      "mgMin": "use doseToRateMgMin",
+      "mgHr": "rate is the dose; no weight conversion",
+      "unitsHr": "use unitsToRate / rateToUnits"
+    }
+  },
+  "drugs": [
+    {
+      "id": "dopamine",
+      "generic": "dopamine",
+      "brand": "Intropin",
+      "category": "inotrope",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "vesicant": true,
+      "lasa": "do NOT confuse dopamine with DOBUTamine",
+      "doseMode": "mcgKgMin",
+      "presets": [
+        {
+          "label": "400 mg / 250 mL D5W",
+          "totalDrugMg": 400,
+          "totalVolumeMl": 250
+        },
+        {
+          "label": "800 mg / 250 mL D5W",
+          "totalDrugMg": 800,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 2,
+        "max": 20,
+        "unit": "mcg/kg/min"
+      },
+      "rangeNote": "low/renal 2–5; cardiac/beta 5–10; vasopressor/alpha 10–20",
+      "keyActions": [
+        "Central line + infusion pump; correct hypovolemia first",
+        "Continuous BP & ECG; titrate to ordered MAP",
+        "Check site often — extravasation antidote is phentolamine"
+      ],
+      "nursing": {
+        "before": "Correct hypovolemia (fluids before pressors). Baseline BP, HR, ECG, urine output, IV site.",
+        "administration": "Central line preferred; if no pump, use 60-gtt microdrip. Dose-dependent effects.",
+        "monitor": "Continuous BP and ECG, urine output, peripheral perfusion. Titrate to ordered MAP/BP.",
+        "holdNotify": "New tachy-/dysrhythmias, chest pain, BP outside ordered range.",
+        "extravasation": "Vesicant (boxed warning: tissue necrosis/sloughing/gangrene). Stop, do not flush, aspirate; antidote phentolamine + warm compress.",
+        "teaching": "Report chest pain, palpitations, or pain/burning at the IV site immediately.",
+        "antidote": "Phentolamine for extravasation",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "dobutamine",
+      "generic": "dobutamine",
+      "brand": "Dobutrex",
+      "category": "inotrope",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "vesicant": true,
+      "lasa": "do NOT confuse DOBUTamine with DOPamine",
+      "doseMode": "mcgKgMin",
+      "presets": [
+        {
+          "label": "500 mg / 250 mL D5W",
+          "totalDrugMg": 500,
+          "totalVolumeMl": 250
+        },
+        {
+          "label": "250 mg / 250 mL D5W",
+          "totalDrugMg": 250,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 2,
+        "max": 20,
+        "unit": "mcg/kg/min"
+      },
+      "rangeNote": "primarily inotrope (β1); may lower BP via vasodilation",
+      "keyActions": [
+        "Large vein/central line via pump",
+        "Monitor BP (may drop), HR, ECG for dysrhythmias",
+        "Extravasation antidote: phentolamine"
+      ],
+      "nursing": {
+        "before": "Correct hypovolemia with volume expanders. Baseline VS, ECG.",
+        "administration": "Large vein/central; dilute before use.",
+        "monitor": "BP (may drop), HR, ECG for dysrhythmias, cardiac output/response.",
+        "holdNotify": "Chest pain, SOB, marked tachycardia, numbness/tingling, IV-site pain.",
+        "extravasation": "Vesicant. Stop, leave catheter, aspirate, elevate, warm compress; phentolamine antidote.",
+        "teaching": "Report chest pain, shortness of breath, or site pain immediately.",
+        "antidote": "Phentolamine for extravasation",
+        "contraindication": "Hypertrophic cardiomyopathy with outflow obstruction",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "norepinephrine",
+      "generic": "norepinephrine",
+      "brand": "Levophed",
+      "category": "pressor",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "vesicant": true,
+      "doseMode": "mcgMin",
+      "altDoseMode": "mcgKgMin",
+      "presets": [
+        {
+          "label": "4 mg / 250 mL (16 mcg/mL)",
+          "totalDrugMg": 4,
+          "totalVolumeMl": 250
+        },
+        {
+          "label": "8 mg / 250 mL (32 mcg/mL)",
+          "totalDrugMg": 8,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 2,
+        "max": 30,
+        "unit": "mcg/min"
+      },
+      "rangeNote": "first-line in septic shock; also dosed 0.01–1 mcg/kg/min",
+      "keyActions": [
+        "Central/large-bore line — avoid lower-extremity veins",
+        "BP q2–5 min during titration (arterial ideal)",
+        "Assess site q5–15 min; extravasation → phentolamine"
+      ],
+      "nursing": {
+        "before": "Ensure adequate volume. Baseline BP/HR. Central or large-bore antecubital line; avoid lower-extremity veins.",
+        "administration": "Have cardiac monitor and resuscitation cart nearby.",
+        "monitor": "BP every few minutes during titration (arterial ideal), HR, rhythm, urine output, perfusion. Assess peripheral site q5–15 min.",
+        "holdNotify": "BP outside ordered MAP target, new dysrhythmia, signs of poor perfusion.",
+        "extravasation": "Potent vesicant → ischemia/necrosis. Stop, aspirate; phentolamine.",
+        "teaching": "Report site pain/burning immediately.",
+        "antidote": "Phentolamine for extravasation",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "epinephrine",
+      "generic": "epinephrine",
+      "brand": "Adrenalin",
+      "category": "pressor",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "vesicant": true,
+      "doseMode": "mcgMin",
+      "altDoseMode": "mcgKgMin",
+      "presets": [
+        {
+          "label": "1 mg / 250 mL (4 mcg/mL)",
+          "totalDrugMg": 1,
+          "totalVolumeMl": 250
+        },
+        {
+          "label": "2 mg / 250 mL (8 mcg/mL)",
+          "totalDrugMg": 2,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 2,
+        "max": 10,
+        "unit": "mcg/min"
+      },
+      "rangeNote": "infusion ≠ arrest push dose; also 0.01–0.08 mcg/kg/min",
+      "keyActions": [
+        "Verify infusion vs arrest dose before giving",
+        "Continuous BP, HR, ECG; watch blood glucose",
+        "Extravasation antidote: phentolamine"
+      ],
+      "nursing": {
+        "before": "Baseline VS, ECG, glucose (esp. diabetics).",
+        "administration": "Verify infusion vs arrest dose. Titrate to response.",
+        "monitor": "Continuous BP, HR, rhythm/ECG (dysrhythmia risk), blood glucose (hyperglycemia).",
+        "holdNotify": "Chest pain, dysrhythmias, severe hypertension.",
+        "extravasation": "Vesicant (boxed warning). Stop, aspirate; phentolamine.",
+        "teaching": "Report palpitations, chest pain, anxiety, or site pain.",
+        "antidote": "Phentolamine for extravasation",
+        "source": "per AHA ACLS guidelines & FDA labeling (DailyMed)"
+      }
+    },
+    {
+      "id": "phenylephrine",
+      "generic": "phenylephrine",
+      "brand": "Neo-Synephrine",
+      "category": "pressor",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "doseMode": "mcgMin",
+      "presets": [
+        {
+          "label": "50 mg / 250 mL (200 mcg/mL)",
+          "totalDrugMg": 50,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 40,
+        "max": 180,
+        "unit": "mcg/min"
+      },
+      "rangeNote": "pure alpha; watch reflex bradycardia",
+      "keyActions": [
+        "Titrate to ordered BP",
+        "Watch reflex bradycardia as BP rises",
+        "Vasoconstrictor — site precautions; phentolamine"
+      ],
+      "nursing": {
+        "before": "Correct volume. Baseline VS.",
+        "monitor": "BP and HR — reflex bradycardia as BP rises; urine output/perfusion.",
+        "holdNotify": "Bradycardia, BP outside target.",
+        "extravasation": "Vasoconstrictor — vesicant precautions; phentolamine.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "vasopressin",
+      "generic": "vasopressin",
+      "brand": "Pitressin",
+      "category": "pressor",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "doseMode": "unitsHr",
+      "presets": [
+        {
+          "label": "20 units / 100 mL (0.2 units/mL)",
+          "totalUnits": 20,
+          "totalVolumeMl": 100
+        }
+      ],
+      "doseRange": {
+        "min": 0.03,
+        "max": 0.04,
+        "unit": "units/min"
+      },
+      "rangeNote": "fixed dose, NOT titrated; adjunct to norepinephrine",
+      "keyActions": [
+        "Fixed dose — do NOT titrate",
+        "Adjunct to norepinephrine",
+        "Watch peripheral/mesenteric ischemia"
+      ],
+      "nursing": {
+        "administration": "Fixed dose; adjunct in septic shock.",
+        "monitor": "BP, perfusion, urine output; watch for peripheral/mesenteric ischemia.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "amiodarone",
+      "generic": "amiodarone",
+      "brand": "Cordarone / Nexterone",
+      "category": "antiarrhythmic",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "doseMode": "mgMin",
+      "presets": [
+        {
+          "label": "Maintenance 900 mg / 500 mL D5W",
+          "totalDrugMg": 900,
+          "totalVolumeMl": 500
+        },
+        {
+          "label": "Maintenance 450 mg / 250 mL D5W",
+          "totalDrugMg": 450,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 0.5,
+        "max": 1,
+        "unit": "mg/min"
+      },
+      "rangeNote": "stable VT: 150 mg over 10 min, then 1 mg/min ×6 hr, then 0.5 mg/min ×18 hr. Use D5W.",
+      "keyActions": [
+        "Use D5W with inline filter; central line preferred",
+        "Continuous ECG (QT, bradycardia) & BP",
+        "Slow the rate for hypotension"
+      ],
+      "nursing": {
+        "before": "Baseline BP, HR, continuous ECG.",
+        "administration": "Use D5W; inline filter; central line preferred for prolonged use.",
+        "monitor": "Continuous ECG (QT prolongation, bradycardia), BP (hypotension with rapid infusion), IV site (phlebitis).",
+        "holdNotify": "Significant bradycardia, hypotension, QT prolongation.",
+        "contraindication": "Pregnancy/lactation (Category D)",
+        "source": "per AHA ACLS guidelines & FDA labeling (DailyMed)"
+      }
+    },
+    {
+      "id": "lidocaine",
+      "generic": "lidocaine",
+      "brand": "Xylocaine",
+      "category": "antiarrhythmic",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "doseMode": "mgMin",
+      "presets": [
+        {
+          "label": "1 g / 250 mL (4 mg/mL)",
+          "totalDrugMg": 1000,
+          "totalVolumeMl": 250
+        },
+        {
+          "label": "2 g / 250 mL (8 mg/mL)",
+          "totalDrugMg": 2000,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 1,
+        "max": 4,
+        "unit": "mg/min"
+      },
+      "rangeNote": "bolus 1–1.5 mg/kg; antiarrhythmic alternative to amiodarone",
+      "keyActions": [
+        "Continuous ECG & BP",
+        "Watch CNS toxicity: confusion, slurred speech, perioral numbness, seizures",
+        "Stop & notify for any neuro signs"
+      ],
+      "nursing": {
+        "monitor": "ECG, BP; watch CNS toxicity — confusion, slurred speech, perioral numbness, tremor, seizures.",
+        "holdNotify": "Any neuro toxicity signs.",
+        "source": "per AHA ACLS guidelines & FDA labeling (DailyMed)"
+      }
+    },
+    {
+      "id": "nitroglycerin",
+      "generic": "nitroglycerin",
+      "brand": "Tridil / Nitro-Bid",
+      "category": "vasodilator",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "lasa": "nitroglycerin vs nitroprusside — verify carefully",
+      "doseMode": "mcgMin",
+      "presets": [
+        {
+          "label": "50 mg / 250 mL (200 mcg/mL)",
+          "totalDrugMg": 50,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 5,
+        "max": 200,
+        "unit": "mcg/min"
+      },
+      "rangeNote": "start 5 mcg/min, titrate; non-PVC tubing ideal",
+      "keyActions": [
+        "Non-PVC tubing; ordered in mcg/min",
+        "BP continuously; hold if SBP below floor (often <90)",
+        "Ask about PDE-5 inhibitors (sildenafil) — profound hypotension"
+      ],
+      "nursing": {
+        "before": "Baseline BP/HR; confirm SBP adequate. Ask about PDE inhibitors (sildenafil/tadalafil) — combination causes profound hypotension.",
+        "administration": "Non-PVC tubing (drug adsorbs to PVC). Ordered in mcg/min.",
+        "monitor": "BP frequently/continuously, HR (reflex tachycardia), headache (common), chest-pain relief.",
+        "holdNotify": "SBP below ordered floor (commonly <90), worsening hypotension.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "nicardipine",
+      "generic": "nicardipine",
+      "brand": "Cardene",
+      "category": "vasodilator",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "doseMode": "mgHr",
+      "presets": [
+        {
+          "label": "25 mg / 250 mL (0.1 mg/mL)",
+          "totalDrugMg": 25,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 5,
+        "max": 15,
+        "unit": "mg/hr"
+      },
+      "rangeNote": "start 5 mg/hr, ↑2.5 mg/hr q5–15 min, max 15 mg/hr (ordered in mg/hr)",
+      "keyActions": [
+        "Ordered in mg/hr (not mcg/kg/min)",
+        "Continuous BP & HR; start 5, max 15 mg/hr",
+        "Rotate IV site (phlebitis)"
+      ],
+      "nursing": {
+        "administration": "Ordered in mg/hr (not mcg/kg/min). Start 5 mg/hr, max 15 mg/hr.",
+        "monitor": "BP and HR continuously; reflex tachycardia; rotate IV site per policy (phlebitis).",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "nitroprusside",
+      "generic": "sodium nitroprusside",
+      "brand": "Nipride / Nitropress",
+      "category": "vasodilator",
+      "group": "Critical-care drips (vasoactive)",
+      "highAlert": true,
+      "lasa": "nitroprusside vs nitroglycerin — verify carefully",
+      "doseMode": "mcgKgMin",
+      "presets": [
+        {
+          "label": "50 mg / 250 mL D5W (200 mcg/mL)",
+          "totalDrugMg": 50,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 0.3,
+        "max": 10,
+        "unit": "mcg/kg/min"
+      },
+      "rangeNote": "start ~0.3 mcg/kg/min, titrate; do not hold max dose long; cyanide risk",
+      "keyActions": [
+        "Protect bag from light; use D5W",
+        "Continuous arterial BP",
+        "Watch cyanide/thiocyanate toxicity (AMS, acidosis)"
+      ],
+      "nursing": {
+        "before": "Baseline BP, renal/hepatic function. ICU-level monitoring.",
+        "administration": "Protect from light (wrap bag). D5W. Fast, reversible.",
+        "monitor": "Continuous arterial BP; cyanide/thiocyanate toxicity — metabolic acidosis, AMS, dyspnea, bradycardia, seizures; thiocyanate level on/after day 3.",
+        "holdNotify": "Toxicity signs; hypotension below target.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "heparin",
+      "generic": "heparin",
+      "brand": "—",
+      "category": "anticoagulant",
+      "group": "Anticoagulants & antiplatelets",
+      "highAlert": true,
+      "doseMode": "unitsHr",
+      "presets": [
+        {
+          "label": "25,000 units / 250 mL (100 units/mL)",
+          "totalUnits": 25000,
+          "totalVolumeMl": 250
+        }
+      ],
+      "doseRange": {
+        "min": 12,
+        "max": 18,
+        "unit": "units/kg/hr (per nomogram)"
+      },
+      "rangeNote": "weight-based per protocol/nomogram",
+      "keyActions": [
+        "Two-nurse independent check; dose per nomogram",
+        "Monitor aPTT/anti-Xa + platelets (HIT)",
+        "Bleeding precautions; antidote protamine"
+      ],
+      "nursing": {
+        "before": "Baseline aPTT/anti-Xa, CBC/platelets, weight. Never interchange flush vs infusion concentration — read the label.",
+        "administration": "Two-nurse independent check. Per nomogram/protocol.",
+        "monitor": "aPTT or anti-Xa per protocol; platelets (HIT); bleeding (gums, urine, stool, IV sites, neuro changes).",
+        "holdNotify": "Active bleeding, platelet drop, critical aPTT.",
+        "antidote": "Protamine sulfate",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "insulin",
+      "generic": "regular insulin",
+      "brand": "Humulin R / Novolin R",
+      "category": "insulin",
+      "group": "Endocrine & diabetes",
+      "highAlert": true,
+      "doseMode": "unitsHr",
+      "presets": [
+        {
+          "label": "100 units / 100 mL NS (1 unit/mL)",
+          "totalUnits": 100,
+          "totalVolumeMl": 100
+        }
+      ],
+      "doseRange": {
+        "min": 0.1,
+        "max": 0.1,
+        "unit": "units/kg/hr (per DKA protocol)"
+      },
+      "rangeNote": "per DKA/glucose protocol; typically 0.1 unit/kg/hr",
+      "keyActions": [
+        "Two-nurse check; dedicated line, prime tubing",
+        "Glucose q1h (q30min titrating) + potassium",
+        "Add dextrose per protocol when glucose <250"
+      ],
+      "nursing": {
+        "before": "Baseline glucose, potassium. Dedicated line. Two-nurse check.",
+        "administration": "1 unit/mL standard. Never confuse units with mL. Prime tubing (insulin adsorbs to plastic).",
+        "monitor": "Finger-stick glucose q1h (q30min during titration); potassium (hypokalemia). Add dextrose per protocol when glucose <250 mg/dL.",
+        "holdNotify": "Hypoglycemia, hypokalemia.",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    },
+    {
+      "id": "magnesium",
+      "generic": "magnesium sulfate",
+      "brand": "—",
+      "category": "electrolyte",
+      "group": "Fluids & electrolytes",
+      "highAlert": true,
+      "doseMode": "mgHr",
+      "presets": [
+        {
+          "label": "20 g / 500 mL",
+          "totalDrugMg": 20000,
+          "totalVolumeMl": 500
+        }
+      ],
+      "doseRange": {
+        "min": 1000,
+        "max": 2000,
+        "unit": "mg/hr (1–2 g/hr)"
+      },
+      "rangeNote": "OB/torsades per protocol",
+      "keyActions": [
+        "Pump-controlled; keep calcium gluconate ready",
+        "Check deep tendon reflexes, RR, BP, urine output",
+        "Stop & notify: absent reflexes or RR <12"
+      ],
+      "nursing": {
+        "monitor": "Deep tendon reflexes (loss = early toxicity), respiratory rate, BP, urine output, mag level.",
+        "holdNotify": "Absent reflexes, RR <12, respiratory depression.",
+        "antidote": "Calcium gluconate",
+        "source": "per FDA labeling (DailyMed) & Open RN Nursing Pharmacology (CC BY)"
+      }
+    }
+  ]
+}
