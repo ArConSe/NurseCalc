@@ -343,13 +343,61 @@ export function unitsToRate({ unitsPerHr, totalUnits, totalVolumeMl }) {
 
 export function rateToUnits({ rateMlHr, totalUnits, totalVolumeMl }) {
   const concUnitsMl = totalUnits / totalVolumeMl;
-  const value = rateMlHr * concUnitsMl;
+  const raw = rateMlHr * concUnitsMl;
+  // keep fractions (e.g. insulin 0.5 units/hr); never round to whole units
+  const value = round(raw, 1);
   return {
-    value: round(value, 0),
+    value,
+    rawValue: round(raw, 4),
     unit: "units/hr",
     concUnitsMl: round(concUnitsMl, 2),
-    methods: { formula: `units/hr = ${rateMlHr} mL/hr × ${round(concUnitsMl, 2)} units/mL = ${round(value, 0)} units/hr` },
-    steps: [`units/hr = ${rateMlHr} × ${round(concUnitsMl, 2)} = ${round(value, 0)} units/hr`],
+    methods: { formula: `units/hr = ${rateMlHr} mL/hr × ${round(concUnitsMl, 2)} units/mL = ${value} units/hr` },
+    steps: [`units/hr = ${rateMlHr} × ${round(concUnitsMl, 2)} = ${value} units/hr`],
+  };
+}
+
+/**
+ * units/min ↔ mL/hr (vasopressin: ordered in units/min, pump runs in mL/hr)
+ * mL/hr = units/min × 60 ÷ concentration (units/mL)
+ */
+export function unitsMinToRate({ unitsPerMin, totalUnits, totalVolumeMl }) {
+  const concUnitsMl = totalUnits / totalVolumeMl;
+  // show enough concentration digits that the written steps give the same answer
+  const c = round(concUnitsMl, 4);
+  const value = (unitsPerMin * 60) / concUnitsMl;
+  return {
+    value: round(value, 1),
+    unit: "mL/hr",
+    concUnitsMl: round(concUnitsMl, 2),
+    methods: {
+      formula: `mL/hr = (${unitsPerMin} units/min × 60) ÷ ${c} units/mL = ${round(value, 1)} mL/hr`,
+    },
+    steps: [
+      `Concentration = ${totalUnits} units ÷ ${totalVolumeMl} mL = ${c} units/mL`,
+      `units/hr = ${unitsPerMin} units/min × 60 = ${round(unitsPerMin * 60, 2)} units/hr`,
+      `mL/hr = ${round(unitsPerMin * 60, 2)} ÷ ${c} = ${round(value, 1)} mL/hr`,
+    ],
+  };
+}
+
+export function rateToUnitsMin({ rateMlHr, totalUnits, totalVolumeMl }) {
+  const concUnitsMl = totalUnits / totalVolumeMl;
+  // show enough concentration digits that the written steps give the same answer
+  const c = round(concUnitsMl, 4);
+  const raw = (rateMlHr * concUnitsMl) / 60;
+  const value = round(raw, 3);
+  return {
+    value,
+    rawValue: round(raw, 5),
+    unit: "units/min",
+    concUnitsMl: round(concUnitsMl, 2),
+    methods: {
+      formula: `units/min = (${rateMlHr} mL/hr × ${c} units/mL) ÷ 60 = ${value} units/min`,
+    },
+    steps: [
+      `units/hr = ${rateMlHr} × ${c} = ${round(rateMlHr * concUnitsMl, 2)} units/hr`,
+      `units/min = ${round(rateMlHr * concUnitsMl, 2)} ÷ 60 = ${value} units/min`,
+    ],
   };
 }
 
