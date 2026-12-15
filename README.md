@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NurseCalc
 
-## Getting Started
+Free, offline, nursing-focused medication calculator for nursing students and nurses
+(Philippine context). It shows the **full worked solution** for every calculation in all
+three methods (basic formula, ratio & proportion, dimensional analysis), runs **safety
+checks on every input**, and surfaces **handbook-based nursing considerations**.
 
-First, run the development server:
+Live site (after the first deploy from `main`): https://arconse.github.io/NurseCalc/
+
+> ⚕️ Reference & learning tool. Verify against the order and facility policy.
+> Not a substitute for clinical judgment. Not a dose-issuing medical device.
+
+## Calculators
+
+| Screen | Engine function(s) |
+| --- | --- |
+| IV Drip Rate (gtt/min) — gravity, prominent | `dripRate` |
+| Weight-Based Dosing (kg/lb toggle) | `weightBased` |
+| Titration drips — bidirectional, 14 drug presets | `doseToRateWeight`, `rateToDoseWeight`, `doseToRateMcgMin`, `rateToDoseMcgMin`, `doseToRateMgMin`, `rateToDoseMgMin`, `doseToRateMgHr`, `rateToDoseMgHr`, `unitsToRate`, `rateToUnits`, `unitsMinToRate`, `rateToUnitsMin` |
+| Oral / Tablet | `oralTablet` |
+| Liquid / Injectable | `liquidDose` |
+| IV Pump Rate (mL/hr) | `pumpRate` |
+| Infusion Time (+ completion clock) | `infusionTime` |
+| Reconstitution | `reconstitution` |
+| Safe Dose Range (classifies the order) | `safeDoseRange` |
+| BSA Mosteller (+ optional mg/m² dose) | `bsaMosteller`, `bsaDose` |
+
+## Architecture
+
+- **All math** lives in `src/lib/calc-engine.js`; **all checks** in `src/lib/validation.js`;
+  rounding/display rules in `src/lib/format.js`. Screens are thin UI wrappers — no inline formulas.
+- Drug data + nursing cards: `src/data/drug-presets.json` (titration drips) and
+  `src/data/drug-guide.json` (ward/emergency meds), merged via `src/lib/drugs.js`
+  (institution-variable; the order and facility policy override).
+- Each nursing card leads with a **Key nursing actions** checklist (the at-a-glance "what to do"),
+  then detailed sections with safety items (hold/notify, extravasation, antidote) gently color-cued.
+- gtt/min always rounds to whole drops; mL/hr has a pump-precision toggle; high-alert doses
+  are never silently rounded (unrounded value shown).
+- High-alert / vesicant / LASA / pediatric banners fire automatically from the presets.
+- Offline-first: no network calls at runtime; no browser storage.
+- Soft, low-glare visual system (light theme default, dark toggle) tuned for long sessions.
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # local dev server
+npm test         # 35 tests: engine vs. reference worked examples, validation, UI smoke
+npm run build    # production bundle in dist/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Clinical sourcing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open, freely available references only — knowledge that shouldn't be paywalled:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Formulas** — Open RN / OpenStax dosage-calculation curriculum (CC BY), cross-checked against
+  the Gray Morris worked examples.
+- **Drug data** — paraphrased from U.S. FDA prescribing information (DailyMed / openFDA), Open RN
+  *Nursing Pharmacology* (CC BY), StatPearls, MedlinePlus, the WHO Model Formulary, and AHA ACLS
+  guidelines for the emergency/cardiac drugs. Each card carries its citation; dose ranges,
+  antidotes, and high-alert handling were spot-verified against these sources (2025–2026).
 
-## Learn More
+No copyrighted monograph text (Davis's, Lippincott, Mosby's) is reproduced. Standard concentrations
+are institution-variable presets; the prescriber's order and facility policy always override.
+Pediatric dosing defers to a pediatric reference and facility protocol.
 
-To learn more about Next.js, take a look at the following resources:
+## Roadmap (per BUILD.md)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Phase 3 — Practice Mode: randomized drills with answer-checking and rationale.
+- Phase 4 — PWA manifest + service worker, accessibility pass, optional Capacitor wrap.

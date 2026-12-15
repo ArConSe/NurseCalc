@@ -1,0 +1,117 @@
+/* ============================================================
+   NurseCalc Design System — Single-file token bundle
+   Import this ONE file in your app entry point.
+   e.g. import './nursecalc-ds/nursecalc.css';
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* COLORS */
+  --nc-blue:    #76C3E1;
+  --nc-mint:    #5FD6C4;
+  --nc-sun:     #FFC861;
+  --nc-wash:    #EDF8FB;
+  --nc-ink:     #1F3D4D;
+  --nc-alert:   #FF7A7A;
+  --nc-white:   #FFFFFF;
+  --nc-surface: #F5FBFD;
+  --nc-border:  #D9EAF1;
+  --nc-muted:   #6A8A98;
+  --nc-blue-soft:  #E4F4FA;
+  --nc-blue-deep:  #5FB4DD;
+  --nc-mint-soft:  #E1F8F3;
+  --nc-mint-deep:  #43CDB8;
+  --nc-sun-soft:   #FFF3DA;
+
+  /* Clinical states */
+  --nc-safe:        #1EA58C;  --nc-safe-bg:     #E2F7F1;  --nc-safe-dot:    #5FD6C4;
+  --nc-verify:      #D9941F;  --nc-verify-bg:   #FFF3DA;  --nc-verify-dot:  #FFC861;
+  --nc-high:        #E85C5C;  --nc-high-bg:     #FFEAEA;  --nc-high-dot:    #FF7A7A;
+  --nc-info:        #3691BD;  --nc-info-bg:     #EAF6FB;  --nc-info-dot:    #76C3E1;
+
+  /* Gradients */
+  --nc-grad-signature: linear-gradient(150deg, #76C3E1, #5FD6C4);
+  --nc-grad-button:    linear-gradient(120deg, #5FB4DD, #43CDB8);
+  --nc-grad-wash:      linear-gradient(160deg, #ECFBF7, #E6F6FB);
+
+  /* Semantic aliases */
+  --bg-app:         var(--nc-wash);
+  --surface-card:   var(--nc-white);
+  --surface-raised: var(--nc-surface);
+  --surface-sunk:   var(--nc-blue-soft);
+  --border-hair:    var(--nc-border);
+  --text-strong:    var(--nc-ink);
+  --text-body:      var(--nc-ink);
+  --text-muted:     var(--nc-muted);
+  --text-on-fill:   var(--nc-white);
+  --accent:         var(--nc-blue);
+  --accent-2:       var(--nc-mint);
+  --focus-ring:     #76C3E1;
+
+  /* TYPOGRAPHY */
+  --font-display: 'Baloo 2', system-ui, sans-serif;
+  --font-body:    'Nunito', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  --text-2xs: 0.6875rem; --text-xs: 0.75rem;  --text-sm: 0.875rem;
+  --text-base: 1rem;     --text-md: 1.125rem; --text-lg: 1.375rem;
+  --text-xl: 1.75rem;    --text-2xl: 2.25rem; --text-3xl: 3rem; --text-4xl: 4rem;
+  --weight-regular: 400; --weight-medium: 500; --weight-semibold: 600;
+  --weight-bold: 700;    --weight-extra: 800;
+  --leading-tight: 1.1;  --leading-snug: 1.25; --leading-normal: 1.5; --leading-relaxed: 1.65;
+  --tracking-tight: -0.01em; --tracking-normal: 0; --tracking-wide: 0.04em; --tracking-caps: 0.08em;
+
+  /* SPACING & SHAPE */
+  --space-0: 0;      --space-1: 0.25rem; --space-2: 0.5rem;  --space-3: 0.75rem;
+  --space-4: 1rem;   --space-5: 1.25rem; --space-6: 1.5rem;  --space-8: 2rem;
+  --space-10: 2.5rem;--space-12: 3rem;   --space-16: 4rem;
+  --radius-xs: 6px;  --radius-sm: 10px;  --radius-md: 14px;  --radius-lg: 20px;
+  --radius-xl: 28px; --radius-2xl: 36px; --radius-pill: 999px;
+  --control-sm: 36px; --control-md: 48px; --control-lg: 56px;
+  --container-app: 420px; --container-md: 768px; --container-lg: 1100px;
+
+  /* EFFECTS */
+  --shadow-xs:    0 1px 2px rgba(31,61,77,.06);
+  --shadow-sm:    0 2px 8px rgba(31,61,77,.06);
+  --shadow-md:    0 6px 18px rgba(31,61,77,.08);
+  --shadow-lg:    0 14px 34px rgba(31,61,77,.10);
+  --shadow-xl:    0 24px 60px rgba(31,61,77,.14);
+  --shadow-blue:  0 10px 24px rgba(95,180,221,.32);
+  --shadow-mint:  0 10px 24px rgba(67,205,184,.28);
+  --shadow-inset: inset 0 1px 3px rgba(31,61,77,.06);
+  --border-hairline: 1px solid var(--nc-border);
+  --focus-ring-width: 3px;
+  --focus-ring-color: rgba(118,195,225,.55);
+  --focus-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+  --ease-out:    cubic-bezier(0.22,1,0.36,1);
+  --ease-soft:   cubic-bezier(0.4,0,0.2,1);
+  --ease-spring: cubic-bezier(0.34,1.56,0.64,1);
+  --dur-fast: 120ms; --dur-base: 200ms; --dur-slow: 320ms;
+}
+
+/* BASE RESETS */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-body);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--text-strong);
+  line-height: var(--leading-tight);
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+button { font-family: var(--font-body); }
+.nc-num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.nc-eyebrow {
+  font-family: var(--font-body); font-weight: var(--weight-bold);
+  font-size: var(--text-xs); letter-spacing: var(--tracking-wide);
+  text-transform: uppercase; color: var(--text-muted);
+}
