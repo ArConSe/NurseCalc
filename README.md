@@ -45,7 +45,7 @@ Live site (after the first deploy from `main`): https://arconse.github.io/NurseC
 ```bash
 npm install
 npm run dev      # local dev server
-npm test         # 35 tests: engine vs. reference worked examples, validation, UI smoke
+npm test         # engine vs. reference worked examples, validation, UI smoke
 npm run build    # production bundle in dist/
 ```
 
